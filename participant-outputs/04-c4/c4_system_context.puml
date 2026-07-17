@@ -1,0 +1,28 @@
+@startuml
+title Fleet Decision Support System (FDSS) — System Context
+left to right direction
+
+actor "FOC Duty Operator" as FOC
+actor "DPA" as DPA
+actor "Technical Superintendent" as TECH
+actor "Shipboard Master" as MASTER
+
+rectangle "FDSS (Advisory Only)" as FDSS
+rectangle "Source Systems (AIS, Maintenance, Crew, Bunker, Port, Cyber)" as SOURCES
+rectangle "IAM" as IAM
+rectangle "Messaging / Email" as MSG
+
+FOC --> FDSS : investigate and record decisions
+DPA --> FDSS : safety feed and audit
+TECH --> FDSS : evidence review
+MASTER --> FDSS : receive advisory summaries
+SOURCES --> FDSS : read-only evidence
+IAM --> FDSS : authentication and roles
+FDSS --> MSG : draft notifications only
+
+note right of FDSS
+Advisory-only system. No write paths to shipboard control or ops systems.
+Authority boundary: safety cannot be suppressed by commercial roles.
+Connectivity boundary: degraded mode uses cached data.
+end note
+@enduml

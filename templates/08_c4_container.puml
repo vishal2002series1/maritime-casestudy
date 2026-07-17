@@ -1,0 +1,31 @@
+@startuml
+title Maritime Fleet Application — Container Template
+left to right direction
+skinparam componentStyle rectangle
+
+actor "<User>" as User
+
+rectangle "<System under design>" {
+  rectangle "<User interface>" as UI
+  rectangle "<Application service/API>" as API
+  rectangle "<Source translation>" as Translate
+  rectangle "<Decision-support capability>" as Decision
+  database "<Operational read model>" as ReadModel
+  database "<Evidence and decision record>" as Audit
+}
+
+rectangle "<Source systems>" as Sources
+
+User --> UI
+UI --> API
+Sources --> Translate : read-only
+Translate --> ReadModel
+API --> Decision
+Decision --> ReadModel
+API --> Audit : human records only
+
+note bottom
+Define ownership, protocols, failure modes, retention,
+security, scaling and degraded-connectivity behavior.
+end note
+@enduml

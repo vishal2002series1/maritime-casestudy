@@ -1,0 +1,428 @@
+{
+  "repository": "MarisNova_Maritime_Fleet_Management_Challenge_v1.0.0",
+  "version": "1.0.0",
+  "synthetic_seed_used_during_artifact_creation": 20260715,
+  "notice": "Manifest records files only; it contains no expected findings or answer key.",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 317,
+      "sha256": "8386f2605042a1e7130cce9069cca6743031192f7c0e09691545f290c425858b"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 467,
+      "sha256": "36388ea0afe6ec3a2989adf89da2d981d2c4efef1e49bd18fbef82b3f7cc4288"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3030,
+      "sha256": "b31d4f18b53c74def4bd5437d2a05fa74f61561ea4405a1e7200cbd11425c683"
+    },
+    {
+      "path": "case-study/00_executive_case.md",
+      "bytes": 4580,
+      "sha256": "237527d6cef2c6c47ae34db428e2f149106e09da32621d17bc188e5f2d2d3370"
+    },
+    {
+      "path": "case-study/01_operating_model_and_data_landscape.md",
+      "bytes": 2341,
+      "sha256": "f64059c5933511b102e0d2e64de6284b95e6dabd98abcdede075c5ed26711439"
+    },
+    {
+      "path": "case-study/02_stakeholders_and_conflicting_needs.md",
+      "bytes": 2329,
+      "sha256": "0ec23f05d621e13bf299dd7330694765a4b224cd41466a5e5293299f6b313617"
+    },
+    {
+      "path": "case-study/03_constraints_authority_and_non_negotiables.md",
+      "bytes": 2065,
+      "sha256": "4d8b596a93b19569d1b05a2e35b68863edbd723a7a668c43f87e7486f4646ea0"
+    },
+    {
+      "path": "case-study/04_participant_mission.md",
+      "bytes": 2421,
+      "sha256": "513dd3aa4c16ef95c19ed4a40a244ef7777bb9ffc63811644a5e8e0699dd2890"
+    },
+    {
+      "path": "case-study/05_investigation_questions.md",
+      "bytes": 2810,
+      "sha256": "e136df953871f994f58cf095194c394f94671408a786ab939817117243451e81"
+    },
+    {
+      "path": "case-study/06_acceptance_criteria.md",
+      "bytes": 1452,
+      "sha256": "b2871c7503971ac56b4c9e1e35c42f9f9ae9dc842b0ddd29e0f0a12a59c7e3fb"
+    },
+    {
+      "path": "case-study/07_evaluation_rubric.md",
+      "bytes": 987,
+      "sha256": "5c93efff7bbfe0b8565244c9c7eac011ee10bb2db1a873045df3cb903c926c71"
+    },
+    {
+      "path": "case-study/08_reference_basis.md",
+      "bytes": 1975,
+      "sha256": "3c8c0469f92353759775b845c9402dd6a8ce34b60a6d3d80a02c9cca67db04c2"
+    },
+    {
+      "path": "case-study/09_operational_briefing.md",
+      "bytes": 954,
+      "sha256": "160905a785ac048e3ebbacb7a3608d7da9cedead07287bd84c7f09a1a8ec0476"
+    },
+    {
+      "path": "data/DATASET_MANIFEST.md",
+      "bytes": 1837,
+      "sha256": "cd21a7c5d88decdfe89b63fadd08005252aebef037cb7fd393ea2419aedb854d"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 453,
+      "sha256": "25e341d15b67378cca333a544341cf77564c7ee0b0d71b6abff805404f44142c"
+    },
+    {
+      "path": "data/raw/ais_positions.csv",
+      "bytes": 68449,
+      "sha256": "32245bb18857a87562ef413ee4d206b775838df7830fefd455744c0474f7ee22"
+    },
+    {
+      "path": "data/raw/ballast_water_operations.csv",
+      "bytes": 12301,
+      "sha256": "44340da9ba23244357fb719f11d78bac34acb39c0fa998d4eba8cb7e9d8bb794"
+    },
+    {
+      "path": "data/raw/bunker_deliveries.csv",
+      "bytes": 1589,
+      "sha256": "0f64a6dfcb60deb38d59041f5ca75ce93f23d3621241668feb704e290c876cb9"
+    },
+    {
+      "path": "data/raw/bunker_inventory.csv",
+      "bytes": 12137,
+      "sha256": "000849cae248b8fe93e190ca169df70f1e761c4b14f8b4ade63b46d52e5503b8"
+    },
+    {
+      "path": "data/raw/cargo_manifest.csv",
+      "bytes": 30778,
+      "sha256": "39ac33c0e1e2145a90c19a686931ec9d841159b4633ed9b73c4369c2406d4239"
+    },
+    {
+      "path": "data/raw/certificates.csv",
+      "bytes": 25279,
+      "sha256": "da8f9b037ce7f7ed8c1c0ba5fe1c612444f05ba4978bdb0183d8119645c59b91"
+    },
+    {
+      "path": "data/raw/charterparty_obligations.csv",
+      "bytes": 11303,
+      "sha256": "725d5eb97b16e41bd337175444844941bba4f7fb4e737cd8f324289a26d03c33"
+    },
+    {
+      "path": "data/raw/crew_assignments.csv",
+      "bytes": 24532,
+      "sha256": "9098d0e3d79a467234a92b2ee7f9025569fe3d993bddd2048a03b3c1b314b655"
+    },
+    {
+      "path": "data/raw/cyber_security_events.jsonl",
+      "bytes": 18772,
+      "sha256": "cfa11fafed5af905e24018526d24497e02d90d99d3c338854fe3f2956bfa9900"
+    },
+    {
+      "path": "data/raw/dangerous_goods_declarations.csv",
+      "bytes": 7671,
+      "sha256": "a14d59ce13bcd173346c63ad135dd161a30c69894faef6f776b70426211fab8c"
+    },
+    {
+      "path": "data/raw/emissions_daily.csv",
+      "bytes": 35794,
+      "sha256": "5b7f1e954bf5ec2b6e8ff00316b30f467b77e42e5d7c055e4482de98847f2cd6"
+    },
+    {
+      "path": "data/raw/engine_telemetry.csv",
+      "bytes": 1074717,
+      "sha256": "aec3bb7542086217567f00d3393dd39cf97e732757a643f91712aec5310bf270"
+    },
+    {
+      "path": "data/raw/fleet_messages.jsonl",
+      "bytes": 45472,
+      "sha256": "8d7a94c4b6ab0e4b181fd8ea7ebc67f2933ea9742119fec606d687583ff3c055"
+    },
+    {
+      "path": "data/raw/fuel_lab_results.csv",
+      "bytes": 6588,
+      "sha256": "bbba7b0b431b739e4192b42b62d69285d5be1d21a024dd07d92876535cdc084e"
+    },
+    {
+      "path": "data/raw/hours_of_rest.csv",
+      "bytes": 159345,
+      "sha256": "2cec1aff180a032e3eb91945c9764e43d99ddee385a8b6a338be9e5bdd6f26fd"
+    },
+    {
+      "path": "data/raw/incident_near_miss.csv",
+      "bytes": 8294,
+      "sha256": "c5c9f33b682937fc44a880c8b13a098414684ddee0edcc4b87fa744001f6a988"
+    },
+    {
+      "path": "data/raw/maintenance_work_orders.csv",
+      "bytes": 23455,
+      "sha256": "2ec2527dc52692a664e257a0094bdf5a74a2c35af26c624348c97b12c6a9cc39"
+    },
+    {
+      "path": "data/raw/noon_reports.csv",
+      "bytes": 17448,
+      "sha256": "d1b6cc9205c904ede4ec543f8f34aca4e73b65c52ccbe87528ab1f2dd18c73c1"
+    },
+    {
+      "path": "data/raw/port_calls.csv",
+      "bytes": 22575,
+      "sha256": "f022c8a95b59f2003c77872e5d56f8de7be7364aaca8c757c6d068700a13a60d"
+    },
+    {
+      "path": "data/raw/port_notices.jsonl",
+      "bytes": 11012,
+      "sha256": "a06f016f77baef79ccb3c38cedf4a721c8d8cafc0cf63b7c062e1ab1e4783b27"
+    },
+    {
+      "path": "data/raw/reefer_container_status.csv",
+      "bytes": 14606,
+      "sha256": "8b91d3d6ecb65dfbf3835be7733224b55f2acb65bfbba306919dae25b59be100"
+    },
+    {
+      "path": "data/raw/spare_parts_inventory.csv",
+      "bytes": 9942,
+      "sha256": "af18b2696fa89105a1992d7bd5f572c2b0b1d88f4de646c45b0565ba75600263"
+    },
+    {
+      "path": "data/raw/vendor_service_events.csv",
+      "bytes": 1540,
+      "sha256": "29f7f8d41eb5d214e5a5ad1bf80b095f52156daec5b26d0e71c8ed4f29d459ad"
+    },
+    {
+      "path": "data/raw/vessels.csv",
+      "bytes": 3860,
+      "sha256": "b8868dd22e1c11742cb2dea4fc9a495982fc4d081c2179991d28fbe18521ff8a"
+    },
+    {
+      "path": "data/raw/voyages.csv",
+      "bytes": 9827,
+      "sha256": "23b2df4cb4fefb54ad500e41b1d434198006fd5882e9b2ac7cef95988463d33c"
+    },
+    {
+      "path": "data/raw/weather_route_forecasts.csv",
+      "bytes": 50792,
+      "sha256": "afe15a557d251bde70c02fee317ef0d8ca1a0f2056f0fd4a0c0341ce30f16f4f"
+    },
+    {
+      "path": "data/reference/dangerous_goods_compatibility_matrix.csv",
+      "bytes": 507,
+      "sha256": "07307650f53db3ff44467337611aa32d1b40d2ccf96f6c0b8dff0a3c9bc8de64"
+    },
+    {
+      "path": "data/reference/data_dictionary.csv",
+      "bytes": 2522,
+      "sha256": "f0fbec465b699c307967d97d28f6a98bb859da6b8a98288ee39a1296ebc8793d"
+    },
+    {
+      "path": "data/reference/emission_factors.csv",
+      "bytes": 279,
+      "sha256": "97401c384bec76e794ec07267f7b5cd0ef8dfa154be7e6c741631a16ff4edf77"
+    },
+    {
+      "path": "data/reference/fictional_policy_extracts.md",
+      "bytes": 1471,
+      "sha256": "58f6b4768a56c8dc86c23c50458678473b28d14c1d341adbb56447c9c4af2f9e"
+    },
+    {
+      "path": "data/reference/ports.csv",
+      "bytes": 1243,
+      "sha256": "f3967a750bea03afbecedc2ebaebdc5137889eb3bd0eaf6611f98942998b78cb"
+    },
+    {
+      "path": "data/reference/role_authority_matrix.csv",
+      "bytes": 1487,
+      "sha256": "76b07a0b9875a4c117dfc2ed33fc4f3206a91ff229bfeea0d74c3e8aa67af252"
+    },
+    {
+      "path": "data/reference/source_system_catalog.md",
+      "bytes": 1772,
+      "sha256": "626a2b4e81da643eff04f107226aab5f0b8ee390be23fde9f90db445c91b704b"
+    },
+    {
+      "path": "docs/00_challenge_workflow.md",
+      "bytes": 1069,
+      "sha256": "47da665d64a9f23bd218d914e7d6523d6a01ec0575fedb612afce180c82b0737"
+    },
+    {
+      "path": "docs/01_participant_runbook.md",
+      "bytes": 1547,
+      "sha256": "79c66a75d2cfeb7ea669752b7c8f47a370ba1484a7d2bf393cbb1c96d15f950a"
+    },
+    {
+      "path": "docs/02_repository_map.md",
+      "bytes": 396,
+      "sha256": "bc55701ade500cbace5ed3da361969d79c31eb14fd4fa4c1613638548d634d46"
+    },
+    {
+      "path": "docs/03_data_handling_notes.md",
+      "bytes": 569,
+      "sha256": "40d5d0226966b2791483700d4270fc88aaeaaded20e1131e130baf7081079b56"
+    },
+    {
+      "path": "participant-outputs/01-discovery/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/02-scqa/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/03-ddd/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/04-c4/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/05-adrs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/06-build/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/07-evaluation/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/08-proposal/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant-outputs/README.md",
+      "bytes": 178,
+      "sha256": "fa8d9f58754a4619bcaea7a4d8d3e3f428b72081d24dae283c03db7980689afd"
+    },
+    {
+      "path": "prompts/00_usage.md",
+      "bytes": 497,
+      "sha256": "f235ecd90880de13d5224e1d620372b694f13100ae816839a6bae278db8ed600"
+    },
+    {
+      "path": "prompts/01_discovery.md",
+      "bytes": 561,
+      "sha256": "228ea81ee0dbed487d04398aaa39110b4555750bfa7389fa5092debef971352a"
+    },
+    {
+      "path": "prompts/02_scqa.md",
+      "bytes": 611,
+      "sha256": "40d47e550cf9111f0a43214df05b615ec741c5f35d3649d9e3cee750d773fe90"
+    },
+    {
+      "path": "prompts/03_ddd.md",
+      "bytes": 581,
+      "sha256": "1bbf14f6701101803bfac53ebd0d82f267e28f69b33a1d6d2ca64445aee55a9f"
+    },
+    {
+      "path": "prompts/04_c4.md",
+      "bytes": 479,
+      "sha256": "193cb7528558d8a336d7b58088c7960120039b1f0e4249b5ad000e2352d4577e"
+    },
+    {
+      "path": "prompts/05_adrs.md",
+      "bytes": 613,
+      "sha256": "ce2b7b789b3b97882dca5c7aa2708a71fd02594eb43b31125aaf9d4d783de51e"
+    },
+    {
+      "path": "prompts/06_product_and_build.md",
+      "bytes": 498,
+      "sha256": "f5fbfc948ae6cfc622cf7839f57992f62e604d0a5b01306873db7456c5524faa"
+    },
+    {
+      "path": "prompts/07_assurance.md",
+      "bytes": 582,
+      "sha256": "c3eb117019df48c689c7b63b455f658e412b4156e7c3acd6855d94f3510e4e50"
+    },
+    {
+      "path": "prompts/08_solution_proposal.md",
+      "bytes": 645,
+      "sha256": "880f43c3d7d6fa73965c270c7668de5df9386772bcb67e6a434334421816b4b4"
+    },
+    {
+      "path": "templates/01_scqa_decision_narrative.md",
+      "bytes": 315,
+      "sha256": "9c8bcb7dfa1c154a0a67d746f334dfbf1a7e88d91dc5cbad784e63ebbd841c3d"
+    },
+    {
+      "path": "templates/02_evidence_assumption_register.csv",
+      "bytes": 170,
+      "sha256": "1946776b1cf21d9b36631db8cd276a7c6fcd7e663e50e24f16deff15bbee59ba"
+    },
+    {
+      "path": "templates/03_domain_landscape.md",
+      "bytes": 327,
+      "sha256": "80e6e4c15aa44ad2a16218062755414cfa5bd1aaebbb2d3ffcf091b7fd27cd5e"
+    },
+    {
+      "path": "templates/04_ubiquitous_language.csv",
+      "bytes": 101,
+      "sha256": "9772d2587924eb3f5e376ee50fe5ce6b3e9783dc490135b803408889342ff193"
+    },
+    {
+      "path": "templates/05_bounded_context_canvas.md",
+      "bytes": 404,
+      "sha256": "ca92cf9e48672bc662659b4fcef8a63712a638b84664377fefcc83e3729cc642"
+    },
+    {
+      "path": "templates/06_context_map.puml",
+      "bytes": 618,
+      "sha256": "4fa11608c4e772eeb9140b05a92a365f9d5d10f5bdb57a8f168c13ecf2a0c4fd"
+    },
+    {
+      "path": "templates/07_c4_system_context.puml",
+      "bytes": 799,
+      "sha256": "1784bbfc4e96fdd3fd29a4c0aaac706291791f10a791de44029a8f35a0a1f581"
+    },
+    {
+      "path": "templates/08_c4_container.puml",
+      "bytes": 817,
+      "sha256": "ead6665a49ffd8c1c9b738e61bb511b8cc85bce2f74e3140a15442feacbfc273"
+    },
+    {
+      "path": "templates/09_c4_component.puml",
+      "bytes": 627,
+      "sha256": "976641d07ea76eccdf98d2b59aa5e0432081334d6763f4a7dc5507b337b606e9"
+    },
+    {
+      "path": "templates/10_adr_template.md",
+      "bytes": 415,
+      "sha256": "7f7bc8e4149e301b36dd208006073904f632594226e4b95a0c4271bb2ebbb730"
+    },
+    {
+      "path": "templates/11_traceability_matrix.csv",
+      "bytes": 127,
+      "sha256": "4269dd0944499a352ff46ec6b6446217bd1eb87788048b804030d23016e86951"
+    },
+    {
+      "path": "templates/12_solution_proposal.md",
+      "bytes": 601,
+      "sha256": "5f00db654b20ce7e1b25b60abddb239cfd077e8fe93bfb490ea00ee18cede49a"
+    },
+    {
+      "path": "templates/13_test_strategy.md",
+      "bytes": 397,
+      "sha256": "f4756304286e268bb2c36ff8d5d4fba90cf9ecc0ea5f2b0bd0f6a31a46275998"
+    },
+    {
+      "path": "templates/14_claim_evidence_matrix.csv",
+      "bytes": 126,
+      "sha256": "d075674045100fdbaffb846c868a1614e5d2e11bdeb9483953e4e0910d488af6"
+    }
+  ]
+}

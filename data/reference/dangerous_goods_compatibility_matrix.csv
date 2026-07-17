@@ -1,0 +1,9 @@
+class_a,class_b,minimum_separation_code,exercise_note
+2.1,3,S2,Do not use this simplified matrix for real stowage
+2.1,5.1,S3,Do not use this simplified matrix for real stowage
+3,5.1,S2,Do not use this simplified matrix for real stowage
+3,8,S1,Do not use this simplified matrix for real stowage
+4.1,5.1,S3,Do not use this simplified matrix for real stowage
+5.1,8,S2,Do not use this simplified matrix for real stowage
+6.1,8,S1,Do not use this simplified matrix for real stowage
+8,9,S0,Exercise reference only

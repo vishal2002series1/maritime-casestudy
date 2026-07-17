@@ -1,0 +1,27 @@
+@startuml
+title Critical Container — Component Template
+left to right direction
+skinparam componentStyle rectangle
+
+component "<Evidence assembler>" as A
+component "<Identity resolver>" as B
+component "<Time and freshness evaluator>" as C
+component "<Conflict detector>" as D
+component "<Domain rules or analytics>" as E
+component "<Option and constraint evaluator>" as F
+component "<Explanation builder>" as G
+component "<Decision recorder>" as H
+
+A --> B
+B --> C
+C --> D
+D --> E
+E --> F
+F --> G
+G --> H
+
+note bottom
+Replace placeholders and sequence with the architecture
+derived from the domain and ADRs.
+end note
+@enduml

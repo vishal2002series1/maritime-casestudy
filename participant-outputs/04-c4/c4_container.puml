@@ -1,0 +1,33 @@
+@startuml
+title Fleet Decision Support System (FDSS) — Container View
+left to right direction
+skinparam componentStyle rectangle
+
+actor "FOC Operator" as User
+
+rectangle "FDSS" {
+  rectangle "Streamlit UI" as UI
+  rectangle "Backend Services" as API
+  rectangle "Correlation Engine" as CORR
+  database "Evidence Store (CSV/JSONL)" as STORE
+  database "Decision Log" as AUDIT
+  rectangle "AI Adapter (Optional)" as AI
+}
+
+rectangle "Source Systems" as SOURCES
+
+User --> UI
+UI --> API
+API --> CORR
+CORR --> STORE
+API --> STORE : read-only
+API --> AUDIT : append-only
+API --> AI : advisory summaries
+SOURCES --> STORE : static ingest
+
+note bottom
+All data sources are synthetic and static for the case study.
+Decision log is append-only and immutable.
+No operational write-back paths exist.
+end note
+@enduml

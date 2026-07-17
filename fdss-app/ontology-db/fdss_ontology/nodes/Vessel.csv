@@ -1,0 +1,23 @@
+Id,Label,label_attribute,vessel_name,vessel_type,imo_number
+VSL-001,Vessel,Vessel,Maris Atlas,CONTAINER,9701009
+VSL-002,Vessel,Vessel,Maris Borealis,BULK_CARRIER,9701011
+VSL-003,Vessel,Vessel,Maris Calypso,PRODUCT_TANKER,9701023
+VSL-004,Vessel,Vessel,Maris Dorado,CHEMICAL_TANKER,9701035
+VSL-005,Vessel,Vessel,Maris Eclipse,RO_RO,9701047
+VSL-006,Vessel,Vessel,Maris Fjord,LNG_CARRIER,9701059
+VSL-007,Vessel,Vessel,Maris Gemini,CONTAINER,9701061
+VSL-008,Vessel,Vessel,Maris Helios,BULK_CARRIER,9701073
+VSL-009,Vessel,Vessel,Maris Indigo,PRODUCT_TANKER,9701085
+VSL-010,Vessel,Vessel,Maris Juno,CHEMICAL_TANKER,9701097
+VSL-011,Vessel,Vessel,Maris Kestrel,RO_RO,9701102
+VSL-012,Vessel,Vessel,Maris Lynx,LNG_CARRIER,9701114
+VSL-013,Vessel,Vessel,Maris Meridian,CONTAINER,9701126
+VSL-014,Vessel,Vessel,Maris Nereid,BULK_CARRIER,9701138
+VSL-015,Vessel,Vessel,Maris Orion,PRODUCT_TANKER,9701140
+VSL-016,Vessel,Vessel,Maris Pioneer,CHEMICAL_TANKER,9701152
+VSL-017,Vessel,Vessel,Maris Quartz,RO_RO,9701164
+VSL-018,Vessel,Vessel,Maris Rhea,LNG_CARRIER,9701176
+VSL-019,Vessel,Vessel,Maris Solstice,CONTAINER,9701188
+VSL-020,Vessel,Vessel,Maris Triton,BULK_CARRIER,9701190
+VSL-021,Vessel,Vessel,Maris Umbra,PRODUCT_TANKER,9701205
+VSL-022,Vessel,Vessel,Maris Vega,CHEMICAL_TANKER,9701217

@@ -1,0 +1,27 @@
+dataset,field,type,description,notes
+vessels.csv,vessel_id,string,Fleet master identifier,Source-specific identifiers also exist
+vessels.csv,imo_number,string,Synthetic IMO-format registry identifier,Fictional
+voyages.csv,voyage_id,string,Voyage-system identifier,May not appear in every source
+voyages.csv,planned_departure_utc,datetime,Planned UTC departure,Can be revised
+port_calls.csv,eta_reported,datetime,Reported ETA,Timezone format varies by source
+ais_positions.csv,event_time_utc,datetime,Position event time,Compare with received time
+ais_positions.csv,received_time_utc,datetime,Shore receipt time,Can reveal latency
+noon_reports.csv,reported_at,datetime,Shipboard report timestamp,May not equal observation period end
+engine_telemetry.csv,value,decimal,Equipment measurement,Interpret with tag and unit
+maintenance_work_orders.csv,due_date,date,Planned due date,Status may lag execution
+spare_parts_inventory.csv,quantity_onboard,integer,Recorded onboard quantity,May differ from physical stock
+bunker_inventory.csv,rob_tonnes,decimal,Recorded remaining on board,Compare units and timestamps
+bunker_deliveries.csv,delivered_quantity_tonnes,decimal,Documented delivery quantity,Compare receipt and lab samples
+fuel_lab_results.csv,test_value,decimal,Laboratory test result,Assess using test name and limits
+crew_assignments.csv,crew_ref,string,Synthetic crew reference,No names supplied
+hours_of_rest.csv,rest_hours_24h,decimal,Recorded rest in prior 24 hours,Requires authorized review
+certificates.csv,valid_to,date,Certificate or qualification expiry,Scope differs
+cargo_manifest.csv,cargo_unit_id,string,Synthetic cargo or parcel identifier,No customer identifiers
+reefer_container_status.csv,supply_temperature_c,decimal,Recorded supply-air temperature,Set point is separate
+dangerous_goods_declarations.csv,imdg_class,string,Declared class,Exercise data only
+ballast_water_operations.csv,operation_time,datetime,Ballast operation timestamp,Plan and record evidence differ
+emissions_daily.csv,fuel_consumed_tonnes,decimal,Reported daily fuel consumed,Boundary may differ from noon report
+charterparty_obligations.csv,obligation_type,string,Fictional commercial obligation,Not legal advice
+weather_route_forecasts.csv,forecast_valid_time,datetime,Forecast validity time,Forecast issue time is separate
+fleet_messages.jsonl,message_time,string,Message timestamp,May use local or UTC notation
+cyber_security_events.jsonl,event_time,string,Security-event time,Operational significance requires investigation

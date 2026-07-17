@@ -1,0 +1,17 @@
+port_code,port_name,country,timezone,latitude,longitude,port_profile,emission_control_area,nominal_max_draft_m
+PAST,Port Asteria,Asteria,UTC+04:00,25.18,55.32,HUB,YES,18.0
+PBRK,BlueRock Terminal,Norhaven,UTC+01:00,51.95,4.14,CONTAINER,YES,14.5
+PCPE,Cape Meridian,South Meridian,UTC+02:00,-33.91,18.42,MULTI,NO,16.0
+PDEL,Delta Anchorage,Delta Republic,UTC+05:30,18.91,72.85,MULTI,NO,15.2
+PEST,Eastwind Port,Eastland,UTC+08:00,1.27,103.82,HUB,YES,16.5
+PFAL,Falcon Bay,Falcon State,UTC+03:00,29.37,47.98,TANKER,YES,20.0
+PGUL,Gullhaven,Westreach,UTC-03:00,-23.95,-46.33,BULK,NO,14.0
+PHBR,Harbor Crown,Crown Isles,UTC+00:00,50.89,-1.4,RO_RO,YES,12.8
+PIVY,Ivy Strait Terminal,Ivy Nation,UTC+09:00,35.43,139.67,MULTI,YES,17.2
+PJDE,Jade River Port,Jade Republic,UTC+07:00,10.77,106.72,CONTAINER,NO,13.5
+PKNG,Kingswater,Kingsland,UTC+10:00,-33.86,151.2,MULTI,NO,14.8
+PLGN,Lagoon Roads,Lagoon Federation,UTC+05:00,6.93,79.84,BUNKER,NO,18.5
+PMON,Monsoon Gateway,Monsoon State,UTC+06:00,22.28,91.8,BULK,NO,12.0
+PNTH,Northstar Terminal,Northstar,UTC+02:00,59.44,24.75,MULTI,YES,11.5
+PORC,Orchid Container Port,Orchid Republic,UTC+08:00,22.3,114.17,CONTAINER,YES,16.0
+PRVN,Ravenna Roads,Raven Republic,UTC-05:00,40.67,-74.05,MULTI,YES,15.0

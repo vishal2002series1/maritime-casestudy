@@ -1,0 +1,25 @@
+@startuml
+title MarisNova Context Map
+left to right direction
+skinparam componentStyle rectangle
+
+rectangle "Identity and Provenance" as IDP
+rectangle "Exposure Correlation" as COR
+rectangle "Decision Support UI" as UI
+rectangle "Decision Recording and Audit" as DEC
+rectangle "Safety Governance" as SAF
+rectangle "AI Assistance" as AI
+
+IDP --> COR : upstream; evidence with provenance
+COR --> UI : upstream; exposures and attention scores
+UI --> DEC : downstream; human decisions
+DEC --> SAF : downstream; deferrals and audit
+COR --> SAF : upstream; safety-category exposures
+UI --> AI : request summaries
+AI --> UI : advisory text only
+
+note bottom
+No operational write-back. Safety Governance has authority separation from commercial roles.
+Anti-corruption needed between source-specific language and domain terms.
+end note
+@enduml

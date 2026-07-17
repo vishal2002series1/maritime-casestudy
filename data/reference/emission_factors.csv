@@ -1,0 +1,5 @@
+fuel_grade,co2_factor_tco2_per_tfuel,exercise_note
+VLSFO,3.114,Illustrative factor for synthetic exercise
+MGO,3.206,Illustrative factor for synthetic exercise
+LNG,2.750,Illustrative combustion factor; methane effects excluded
+BIO_BLEND_B20,2.600,Illustrative exercise value only

@@ -1,0 +1,27 @@
+@startuml
+title Correlation Engine — Component View
+left to right direction
+skinparam componentStyle rectangle
+
+component "Data Loader" as A
+component "Identity Resolver" as B
+component "Freshness Evaluator" as C
+component "Conflict Detector" as D
+component "Exposure Rules" as E
+component "Decision Window Estimator" as F
+component "Explanation Builder" as G
+component "Exposure Export" as H
+
+A --> B
+B --> C
+C --> D
+D --> E
+E --> F
+F --> G
+G --> H
+
+note bottom
+Components produce explainable exposures with provenance and conflict visibility.
+No component issues operational commands.
+end note
+@enduml

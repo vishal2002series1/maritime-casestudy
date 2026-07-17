@@ -1,0 +1,60 @@
+incident_id,vessel_ref,event_date,category,severity_band,summary,corrective_action_status,linked_work_order,reported_at
+INC-001-1,Maris Atlas,2026-05-26,PERSONNEL,OBSERVATION,Operational deviation identified and corrected.,IN_PROGRESS,WO-00142,2026-05-26T04:00:00Z
+INC-001-2,Maris Atlas,2026-02-16,POLLUTION_PREVENTION,MINOR,Operational deviation identified and corrected.,CLOSED,WO-00059,2026-02-16T22:00:00Z
+INC-001-3,Maris Atlas,2026-02-25,POLLUTION_PREVENTION,SIGNIFICANT,Environmental record discrepancy identified.,CLOSED,WO-00089,2026-02-26T07:00:00Z
+INC-002-1,Maris Borealis,2026-03-16,PERSONNEL,SIGNIFICANT,Environmental record discrepancy identified.,OPEN,WO-00118,2026-03-17T06:00:00Z
+INC-003-1,Maris Calypso,2026-05-27,POLLUTION_PREVENTION,SIGNIFICANT,Cargo-monitoring exception reviewed.,CLOSED,,2026-05-27T22:00:00Z
+INC-003-2,Maris Calypso,2026-04-11,PERSONNEL,NEAR_MISS,Cargo-monitoring exception reviewed.,OPEN,WO-00120,2026-04-11T15:00:00Z
+INC-003-3,Maris Calypso,2026-05-16,NAVIGATION,MINOR,Operational deviation identified and corrected.,OPEN,,2026-05-16T09:00:00Z
+INC-003-4,Maris Calypso,2026-05-27,NAVIGATION,NEAR_MISS,Cargo-monitoring exception reviewed.,IN_PROGRESS,,2026-05-27T16:00:00Z
+INC-004-1,Maris Dorado,2026-05-11,MACHINERY,MINOR,Work planning changed after fatigue concern.,CLOSED,WO-00043,2026-05-11T18:00:00Z
+INC-004-2,Maris Dorado,2026-03-29,CARGO,OBSERVATION,Operational deviation identified and corrected.,OPEN,,2026-03-29T03:00:00Z
+INC-004-3,Maris Dorado,2026-03-01,PERSONNEL,NEAR_MISS,Work planning changed after fatigue concern.,CLOSED,,2026-03-01T01:00:00Z
+INC-004-4,Maris Dorado,2026-05-21,CARGO,MINOR,Work planning changed after fatigue concern.,OPEN,,2026-05-22T05:00:00Z
+INC-005-1,Maris Eclipse,2026-05-26,POLLUTION_PREVENTION,OBSERVATION,Environmental record discrepancy identified.,OPEN,,2026-05-26T09:00:00Z
+INC-006-1,Maris Fjord,2026-04-17,SECURITY,OBSERVATION,Communication mismatch during port operation.,IN_PROGRESS,WO-00143,2026-04-17T17:00:00Z
+INC-006-2,Maris Fjord,2026-05-31,MACHINERY,NEAR_MISS,Intermittent equipment behavior required investigation.,CLOSED,WO-00145,2026-05-31T11:00:00Z
+INC-007-1,Maris Gemini,2026-05-07,PORT_OPERATION,NEAR_MISS,Intermittent equipment behavior required investigation.,IN_PROGRESS,,2026-05-08T12:00:00Z
+INC-007-2,Maris Gemini,2026-06-05,NAVIGATION,SIGNIFICANT,Operational deviation identified and corrected.,OPEN,,2026-06-06T07:00:00Z
+INC-007-3,Maris Gemini,2026-05-07,NAVIGATION,NEAR_MISS,Intermittent equipment behavior required investigation.,OPEN,WO-00044,2026-05-08T10:00:00Z
+INC-008-1,Maris Helios,2026-03-02,PORT_OPERATION,SIGNIFICANT,Intermittent equipment behavior required investigation.,CLOSED,,2026-03-02T08:00:00Z
+INC-008-2,Maris Helios,2026-04-28,PORT_OPERATION,SIGNIFICANT,Work planning changed after fatigue concern.,IN_PROGRESS,WO-00136,2026-04-29T05:00:00Z
+INC-009-1,Maris Indigo,2026-04-02,POLLUTION_PREVENTION,OBSERVATION,Intermittent equipment behavior required investigation.,IN_PROGRESS,,2026-04-03T06:00:00Z
+INC-009-2,Maris Indigo,2026-04-10,MACHINERY,SIGNIFICANT,Work planning changed after fatigue concern.,IN_PROGRESS,WO-00103,2026-04-11T16:00:00Z
+INC-009-3,Maris Indigo,2026-06-02,NAVIGATION,OBSERVATION,Intermittent equipment behavior required investigation.,IN_PROGRESS,WO-00098,2026-06-02T07:00:00Z
+INC-009-4,Maris Indigo,2026-02-26,PORT_OPERATION,MINOR,Communication mismatch during port operation.,IN_PROGRESS,,2026-02-27T03:00:00Z
+INC-010-1,Maris Juno,2026-05-07,NAVIGATION,SIGNIFICANT,Operational deviation identified and corrected.,IN_PROGRESS,,2026-05-07T09:00:00Z
+INC-010-2,Maris Juno,2026-05-12,PERSONNEL,SIGNIFICANT,Environmental record discrepancy identified.,IN_PROGRESS,WO-00067,2026-05-13T01:00:00Z
+INC-010-3,Maris Juno,2026-05-23,POLLUTION_PREVENTION,MINOR,Cargo-monitoring exception reviewed.,OPEN,WO-00139,2026-05-23T07:00:00Z
+INC-010-4,Maris Juno,2026-03-11,PORT_OPERATION,MINOR,Communication mismatch during port operation.,OPEN,,2026-03-11T01:00:00Z
+INC-011-1,Maris Kestrel,2026-03-28,POLLUTION_PREVENTION,SIGNIFICANT,Communication mismatch during port operation.,OPEN,,2026-03-29T08:00:00Z
+INC-011-2,Maris Kestrel,2026-04-17,NAVIGATION,MINOR,Communication mismatch during port operation.,OPEN,WO-00154,2026-04-17T11:00:00Z
+INC-012-1,Maris Lynx,2026-04-03,PERSONNEL,NEAR_MISS,Operational deviation identified and corrected.,IN_PROGRESS,WO-00082,2026-04-03T20:00:00Z
+INC-012-2,Maris Lynx,2026-05-15,CARGO,MINOR,Environmental record discrepancy identified.,CLOSED,,2026-05-15T08:00:00Z
+INC-013-1,Maris Meridian,2026-05-30,CARGO,SIGNIFICANT,Cargo-monitoring exception reviewed.,IN_PROGRESS,,2026-05-31T10:00:00Z
+INC-013-2,Maris Meridian,2026-05-05,SECURITY,SIGNIFICANT,Intermittent equipment behavior required investigation.,CLOSED,,2026-05-06T15:00:00Z
+INC-013-3,Maris Meridian,2026-05-05,POLLUTION_PREVENTION,OBSERVATION,Operational deviation identified and corrected.,IN_PROGRESS,,2026-05-06T08:00:00Z
+INC-014-1,Maris Nereid,2026-04-30,POLLUTION_PREVENTION,SIGNIFICANT,Intermittent equipment behavior required investigation.,CLOSED,,2026-04-30T07:00:00Z
+INC-015-1,Maris Orion,2026-03-21,POLLUTION_PREVENTION,OBSERVATION,Intermittent equipment behavior required investigation.,IN_PROGRESS,WO-00150,2026-03-21T04:00:00Z
+INC-015-2,Maris Orion,2026-05-24,SECURITY,MINOR,Communication mismatch during port operation.,OPEN,WO-00137,2026-05-25T12:00:00Z
+INC-015-3,Maris Orion,2026-03-04,SECURITY,NEAR_MISS,Cargo-monitoring exception reviewed.,CLOSED,WO-00028,2026-03-05T11:00:00Z
+INC-016-1,Maris Pioneer,2026-05-31,PORT_OPERATION,OBSERVATION,Cargo-monitoring exception reviewed.,IN_PROGRESS,WO-00072,2026-05-31T23:00:00Z
+INC-016-2,Maris Pioneer,2026-04-07,PERSONNEL,OBSERVATION,Cargo-monitoring exception reviewed.,OPEN,,2026-04-07T13:00:00Z
+INC-016-3,Maris Pioneer,2026-03-19,NAVIGATION,SIGNIFICANT,Environmental record discrepancy identified.,IN_PROGRESS,,2026-03-20T15:00:00Z
+INC-016-4,Maris Pioneer,2026-04-24,PERSONNEL,OBSERVATION,Intermittent equipment behavior required investigation.,CLOSED,,2026-04-25T10:00:00Z
+INC-017-1,Maris Quartz,2026-03-12,POLLUTION_PREVENTION,NEAR_MISS,Cargo-monitoring exception reviewed.,CLOSED,,2026-03-13T05:00:00Z
+INC-017-2,Maris Quartz,2026-03-16,PORT_OPERATION,MINOR,Communication mismatch during port operation.,IN_PROGRESS,WO-00045,2026-03-16T22:00:00Z
+INC-017-3,Maris Quartz,2026-04-26,MACHINERY,OBSERVATION,Communication mismatch during port operation.,OPEN,WO-00076,2026-04-26T13:00:00Z
+INC-018-1,Maris Rhea,2026-02-20,SECURITY,OBSERVATION,Work planning changed after fatigue concern.,IN_PROGRESS,WO-00039,2026-02-20T02:00:00Z
+INC-018-2,Maris Rhea,2026-02-12,SECURITY,SIGNIFICANT,Work planning changed after fatigue concern.,CLOSED,WO-00031,2026-02-12T19:00:00Z
+INC-018-3,Maris Rhea,2026-03-22,NAVIGATION,MINOR,Work planning changed after fatigue concern.,IN_PROGRESS,WO-00049,2026-03-23T04:00:00Z
+INC-019-1,Maris Solstice,2026-03-14,NAVIGATION,OBSERVATION,Cargo-monitoring exception reviewed.,IN_PROGRESS,,2026-03-15T05:00:00Z
+INC-020-1,Maris Triton,2026-04-23,PORT_OPERATION,NEAR_MISS,Communication mismatch during port operation.,OPEN,WO-00084,2026-04-23T05:00:00Z
+INC-020-2,Maris Triton,2026-02-12,PERSONNEL,OBSERVATION,Environmental record discrepancy identified.,OPEN,,2026-02-13T00:00:00Z
+INC-020-3,Maris Triton,2026-05-10,CARGO,MINOR,Intermittent equipment behavior required investigation.,CLOSED,WO-00088,2026-05-11T09:00:00Z
+INC-020-4,Maris Triton,2026-03-01,SECURITY,MINOR,Communication mismatch during port operation.,IN_PROGRESS,,2026-03-01T18:00:00Z
+INC-021-1,Maris Umbra,2026-03-04,PERSONNEL,MINOR,Operational deviation identified and corrected.,IN_PROGRESS,,2026-03-05T08:00:00Z
+INC-021-2,Maris Umbra,2026-02-27,POLLUTION_PREVENTION,NEAR_MISS,Cargo-monitoring exception reviewed.,OPEN,WO-00156,2026-02-27T01:00:00Z
+INC-021-3,Maris Umbra,2026-04-02,NAVIGATION,SIGNIFICANT,Intermittent equipment behavior required investigation.,IN_PROGRESS,WO-00123,2026-04-02T12:00:00Z
+INC-022-1,Maris Vega,2026-02-19,MACHINERY,OBSERVATION,Intermittent equipment behavior required investigation.,IN_PROGRESS,,2026-02-19T03:00:00Z
+INC-022-2,Maris Vega,2026-02-09,PERSONNEL,NEAR_MISS,Communication mismatch during port operation.,CLOSED,,2026-02-09T07:00:00Z

@@ -1,0 +1,15 @@
+services:
+  fdss-postgres:
+    image: postgres:16-alpine
+    container_name: fdss-postgres
+    environment:
+      POSTGRES_DB: fdss
+      POSTGRES_USER: fdss
+      POSTGRES_PASSWORD: fdss_local_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - fdss_pgdata:/var/lib/postgresql/data
+
+volumes:
+  fdss_pgdata:

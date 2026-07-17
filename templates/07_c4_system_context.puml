@@ -1,0 +1,30 @@
+@startuml
+title Maritime Fleet Application — System Context Template
+left to right direction
+
+actor "<Primary operational user>" as User
+actor "<Onboard authority>" as Ship
+actor "<Specialist shore user>" as Specialist
+
+rectangle "<System under design>" as System
+rectangle "<External source system A>" as ExtA
+rectangle "<External source system B>" as ExtB
+rectangle "<External authority or partner>" as ExtC
+
+User --> System : <use>
+Ship --> System : <use or evidence>
+Specialist --> System : <use>
+ExtA --> System : <read-only evidence>
+ExtB --> System : <read-only evidence>
+System --> ExtC : <bounded communication>
+
+note right of System
+Add:
+- system boundary
+- onboard authority boundary
+- trust boundary
+- privacy boundary
+- connectivity boundary
+- prohibited write paths
+end note
+@enduml

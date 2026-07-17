@@ -1,0 +1,10 @@
+MarisNova Maritime Fleet Management Challenge — Training License
+
+Permission is granted to use, modify and redistribute this repository for education,
+workshops and internal evaluation.
+
+All organizations, vessels, identifiers, ports, people, voyages and operational records
+are fictional and synthetic.
+
+THE MATERIAL IS PROVIDED "AS IS". IT IS NOT AN OPERATIONAL, LEGAL, CLASSIFICATION,
+REGULATORY, NAVIGATIONAL, SAFETY, ENVIRONMENTAL OR COMMERCIAL DECISION TOOL.
